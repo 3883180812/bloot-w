@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>汤勇</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  color: #fff;
+}
+.glass {
+  width: 100%;
+  max-width: 420px;
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  border: 1px solid rgba(255,255,255,0.25);
+  border-radius: 24px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+  padding: 30px;
+}
+h1 { font-size: 1.8em; margin-bottom: 20px; text-align: center; animation: float 3s ease-in-out infinite; }
+details {
+  background: rgba(255,255,255,0.1);
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 16px;
+  margin-bottom: 15px;
+  overflow: hidden;
+  animation: float 4s ease-in-out infinite;
+}
+details:nth-child(2) { animation-delay: 0.5s; }
+details:nth-child(3) { animation-delay: 1s; }
+details:nth-child(4) { animation-delay: 1.5s; }
+details[open] { background: rgba(255,255,255,0.18); animation: none; }
+summary {
+  padding: 16px 20px;
+  cursor: pointer;
+  font-size: 1.05em;
+  font-weight: 500;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+summary::-webkit-details-marker { display: none; }
+summary::after { content: '▸'; font-size: 1.2em; transition: transform 0.3s; }
+details[open] summary::after { transform: rotate(90deg); }
+.content { padding: 0 20px 16px; line-height: 1.8; opacity: 0.9; font-size: 0.95em; }
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+</style>
+</head>
+<body>
+<div class="glass">
+<h1>你好，汤勇</h1>
+<details>
+<summary>关于我</summary>
+<div class="content">一只香软的funny</div>
+</details>
+<details>
+<summary>我的项目</summary>
+<div class="content">一只香软的funny</div>
+</details>
+<details>
+<summary>联系我</summary>
+<div class="content">邮箱：38380812@qq.com<br>GitHub：3883180812</div>
+</details>
+</div>
+</body>
+</html>
